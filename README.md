@@ -4,11 +4,25 @@ A clean, unmodified install of *Area-51* (2005) for modern Windows PCs, built fr
 
 **[Download from Releases](https://github.com/VortexHyperBeast/Area-51-Clean-Game/releases/tag/AREA-51)**
 
+# Installation
+
+1. Go to the [Releases page](https://github.com/VortexHyperBeast/Area-51-Clean-Game/releases/tag/AREA-51) and download both files:
+   * `Dreamlnd51-Assets-RC1.zip` (game data)
+   * `A51-windows-x64-release.zip` (game executable)
+2. Create a new, empty folder for the game, for example `C:\Games\Area51`.
+3. Extract `Dreamlnd51-Assets-RC1.zip` into that folder.
+4. Extract `A51-windows-x64-release.zip` into the same folder. Allow it to merge folders so that `A51.exe` and its `SHADERS` folder sit next to the game data.
+5. Run `A51.exe`.
+
+Keep the `SHADERS` folder that came with the executable. The game checks that its shaders match the executable and will not start with shaders from a different build.
+
+To uninstall, delete the game folder.
+
 # Table of Contents
 
-1. [What You Get](#what-you-get)
-2. [Requirements](#requirements)
-3. [Installation](#installation)
+1. [Installation](#installation)
+2. [What You Get](#what-you-get)
+3. [Requirements](#requirements)
 4. [Playing](#playing)
 5. [Troubleshooting](#troubleshooting)
 6. [Building From Source](#building-from-source)
@@ -26,20 +40,6 @@ A clean, unmodified install of *Area-51* (2005) for modern Windows PCs, built fr
 * Windows 10 or 11, 64-bit.
 * A graphics card with Direct3D 12 or Vulkan support.
 * A few GB of free disk space (the asset pack alone is a 1.5 GB download).
-
-# Installation
-
-1. Go to the [Releases page](https://github.com/VortexHyperBeast/Area-51-Clean-Game/releases/tag/AREA-51) and download both files:
-   * `Dreamlnd51-Assets-RC1.zip` (game data)
-   * `A51-windows-x64-release.zip` (game executable)
-2. Create a new, empty folder for the game, for example `C:\Games\Area51`.
-3. Extract `Dreamlnd51-Assets-RC1.zip` into that folder.
-4. Extract `A51-windows-x64-release.zip` into the same folder. Allow it to merge folders so that `A51.exe` and its `SHADERS` folder sit next to the game data.
-5. Run `A51.exe`.
-
-Keep the `SHADERS` folder that came with the executable. The game checks that its shaders match the executable and will not start with shaders from a different build.
-
-To uninstall, delete the game folder.
 
 # Playing
 
