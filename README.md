@@ -11,7 +11,7 @@ A clean, unmodified install of *Area-51* (2005) for modern Windows PCs, built fr
    * `A51-windows-x64-release.zip` (game executable)
 2. Create a new, empty folder for the game, for example `C:\Games\Area51`.
 3. Extract `Dreamlnd51-Assets-RC1.zip` into that folder.
-4. Extract `A51-windows-x64-release.zip` into the same folder. Allow it to merge folders so that `A51.exe` and its `SHADERS` folder sit next to the game data.
+4. Extract `A51-windows-x64-release.zip` into the same folder. Merge the files when prompted.
 5. Run `A51.exe`.
 
 Keep the `SHADERS` folder that came with the executable. The game checks that its shaders match the executable and will not start with shaders from a different build.
